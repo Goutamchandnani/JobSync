@@ -17,7 +17,7 @@ const Layout = ({ children }) => {
                     </div>
                     <nav className="flex items-center gap-4">
                         <a
-                            href="#"
+                            href="https://github.com/Goutamchandnani/JobSync"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-slate-500 hover:text-indigo-600 transition-colors"
